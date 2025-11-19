@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Varun's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+  // Disable automatic scroll restoration from browser session
+  if ('scrollRestoration' in history) {
+    try { history.scrollRestoration = 'manual'; } catch(e) {}
+  }
+
+  window.addEventListener('load', () => {
+    // if the URL had a hash, clear it and ensure we start at top
+    if (location.hash) {
+      // scroll to top instantly
+      window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+      // remove the hash from the URL without reloading
+      history.replaceState(null, document.title, location.pathname + location.search);
+    } else {
+      // still ensure we start at top (covers browser session restoration)
+      window.scrollTo(0,0);
+    }
+  });
+</script>
+</head>
+
+<body>
+    <header>
+        <div class="navbar-island">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#project">Projects</a>
+            <a href="mailto:varunprofessionalkumar@gmail.com"></i>Gmail</a>
+            <a href="https://www.linkedin.com/in/varun-kumar-a35104249/"><i class="fab fa-linkedin"></i>Linkedin</a>
+            <a href="https://github.com/VarunPro398"><i class="fab fa-github"></i>Github</a>
+        </div>
+    </header>
+
+    <main id="home">
+        <section class="about-pic" id="about">
+            <div class="container-about">
+
+                <div class="top-row">
+                    <div class="left-name">
+                        VARUN<br>KUMAR
+                    </div>
+
+                    <div class="right-img">
+                        <img src="portfoliome.jpg" alt="img">
+                    </div>
+                </div>
+
+                <div class="bottom-about">
+                    I’m an aspiring Full Stack Developer with a strong foundation in Java, Python, HTML, CSS,
+                    JavaScript, SQL, and Git. I enjoy turning clean Figma designs into responsive, user-friendly web
+                    interfaces and building projects that solve real problems. My experience in robotics and automation
+                    has strengthened my problem-solving, creativity, and ability to work under pressure. I’m constantly
+                    learning new technologies and looking for opportunities to contribute to impactful products while
+                    growing as a developer.
+                </div>
+
+                <div class="download-button">
+                    <a href="Resume-Varun.pdf" download="Varun Kumar resume">
+                        <button class="button">Download Resume</button>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills">
+            <div class="left-skills">SKILLS</div>
+            <div class="skills-container">
+                <div class="skill1">Java</div>
+                <div class="skill1">Python</div>
+                <div class="skill1">CSS</div>
+                <div class="skill1">Javascript</div>
+                <div class="skill1">Html</div>
+                <div class="skill1">Git</div>
+                <div class="skill1">Excel</div>
+                <div class="skill1">Jira</div>
+                <div class="skill1">SQL</div>
+                <div class="skill1">Fusion360</div>
+                <div class="skill1">FIGMA</div>
+                <div class="skill1">UI/UX</div>
+            </div>
+        </section>
+
+        <section class="project-detail" id="project">
+            <h2 class="project-head">PROJECTS</h2>
+            <div class="project-container">
+                <div class="project-name">
+                    Friday AI - Personal Voice assistant
+                </div>
+                <div class="project-details">
+                    Friday AI is an intelligent personal assistant built using LiveKit Voice for real-time speech
+                    interaction. It integrates the DuckDuckGo API to fetch accurate, privacy-focused information on
+                    demand and uses the Gmail API to read, send, and manage emails seamlessly. Designed for smooth
+                    voice-first usability, Friday AI handles queries, performs tasks, and delivers automated assistance,
+                    making everyday digital interactions faster, smarter, and hands-free.
+                </div>
+            </div>
+            <div class="project-container">
+                <div class="project-name">
+                    Personal Portfolio using Figma
+                </div>
+                <div class="project-details">
+                    I designed and developed my personal portfolio from scratch, beginning with a clean and modern UI
+                    created in Figma. After finalizing the design system, layout, and components, I converted the entire
+                    prototype into a fully responsive website using HTML and CSS. The portfolio showcases my projects,
+                    skills, and experience through a structured, visually appealing interface. It focuses on
+                    performance, accessibility, and a seamless user experience across all devices.
+                </div>
+            </div>
+            <div class="project-container">
+                <div class="project-name">
+                    Robo War Champion - 2022 & 2023
+                </div>
+                <div class="project-details">
+                    In 2022, I earned the Most Destructive Bot Award in Robowar competitions, showcasing engineering
+                    skill, strategy, and high-performance bot design. The following year, I led my own team and achieved
+                    a major milestone by defeating a 7-time world champion, proving our technical innovation and
+                    competitive strength. This experience strengthened my leadership, robotics engineering, and
+                    real-time problem-solving skills, while establishing a strong reputation in combat robotics events.
+                </div>
+            </div>
+            <div class="project-container">
+                <div class="project-name">
+                    Automatic Sanitary napkin Vending machine
+                </div>
+                <div class="project-details">
+                    I built an automated sanitary napkin vending machine that integrates real-time payments using the
+                    Razorpay API using ESP-32 micro-proccessor . The system fetches payment details through the API,
+                    generates and displays a unique QR code, and processes the transaction securely. Once the payment is
+                    confirmed, the machine automatically dispenses the sanitary pad through a controlled mechanism. This
+                    project focuses on automation, hygiene accessibility, and seamless digital payments, delivering a
+                    reliable, user-friendly vending experience.
+                </div>
+            </div>
+            <div class="project-container">
+                <div class="project-name">
+                    Automatic Coffee Maker Machine
+                </div>
+                <div class="project-details">
+                    I designed an automatic coffee maker that combines digital payments and physical automation. Using
+                    Razorpay API integration, the machine fetches payment details, generates a QR code, and confirms
+                    transactions in real time. After successful payment, the system automates the complete coffee-making
+                    process—from dispensing ingredients to heating and brewing the coffee at the ideal temperature. This
+                    project focuses on convenience, seamless payments, and precise automation to deliver a consistent,
+                    user-friendly coffee experience.
+                </div>
+            </div>
+            <div class="project-container">
+                <div class="project-name">
+                    Universal Soft Gripper
+                </div>
+                <div class="project-details">
+                    I developed a universal soft gripper made using PLA material, designed as an adaptable end-effector
+                    for industrial robotic arms. Its flexible structure allows it to securely handle objects of various
+                    shapes, sizes, and surface textures without causing damage. The gripper focuses on versatility,
+                    lightweight design, and cost-effective manufacturing. This project demonstrates efficient
+                    soft-robotics principles for automating tasks in industries where delicate or irregular products
+                    must be handled safely and reliably.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>VARUN's PORTFOLIO</h3>
+            </div>
+            <div class="footer-second">
+                <ul class="footerRef">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="https://github.com/VarunPro398"><i class="fab fa-github"></i>Github</a></li>
+                    <li><a href="https://www.linkedin.com/in/varun-kumar-a35104249/"><i
+                                class="fab fa-linkedin"></i>LinkedIN</a></li>
+                    <li><a href="mailto:varunprofessionalkumar@gmail.com"><i class="fa-solid fa-envelope"></i>Gmail</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-third">
+                <ul class="footerRef">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="https://github.com/VarunPro398"><i class="fab fa-github"></i>Github</a></li>
+                    <li><a href="https://www.linkedin.com/in/varun-kumar-a35104249/"><i
+                                class="fab fa-linkedin"></i>LinkedIN</a></li>
+                    <li><a href="mailto:varunprofessionalkumar@gmail.com"><i class="fa-solid fa-envelope"></i>Gmail</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-fourth">
+                <ul class="footerRef">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="https://github.com/VarunPro398"><i class="fab fa-github"></i>Github</a></li>
+                    <li><a href="https://www.linkedin.com/in/varun-kumar-a35104249/"><i
+                                class="fab fa-linkedin"></i>LinkedIN</a></li>
+                    <li><a href="mailto:varunprofessionalkumar@gmail.com" target="_blank"><i
+                                class="fa-solid fa-envelope"></i> Gmail</a></li>
+                </ul>
+            </div>
+
+            <div class="text-centerd">
+                VARUN's PORTFOLIO | Copyright © 2024 All Rights Reserved
+            </div>
+        </div>
+
+    </footer>
+</body>
+
+</html>

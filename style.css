@@ -1,0 +1,365 @@
+/* ================= COLOR PALETTE ================= */
+:root {
+    --nav-gap: 100px;
+
+    /* Balanced Dark Theme (softer, not fully black) */
+    --body-bg: #000000;                     /* Softer dark background */
+
+    /* About / Card / Glass colors */
+    --about-bg: rgb(35, 33, 37);   /* purple glass for main cards */
+    --skill-bg: rgba(94, 68, 68, 0.409);
+    --project-bg: rgba(94, 68, 68, 0.409);
+    --project-shadow: rgba(164, 24, 24, 0.409);
+
+    /* Text */
+    --name-text: #ffffff;
+    --about-text: #e6e6e6;
+    --project-name: #ffffff;
+    --project-details: #d0d0d0;
+
+    /* Accents / headings */
+    --skills-title: rgb(255, 255, 255);
+    --project-title: rgb(255, 255, 255);
+
+    /* Navbar */
+    --navbar-bg: rgba(255, 255, 0, 0.573);
+    --navbar-hover-1: rgb(255, 255, 3);
+    --navbar-hover-2: rgb(225, 106, 37);
+    --navbar-text: #ffffff;
+
+    /* Hover glows */
+    --skill-hover-1: rgb(255, 255, 3);
+    --skill-hover-2: rgb(225, 106, 37);
+    --skill-hover-3: rgba(255, 0, 255, 0.85);
+
+    --project-hover-1: rgb(255, 255, 3);
+    --project-hover-2: rgb(225, 106, 37);
+    --project-hover-3: rgba(255, 0, 255, 0.8);
+
+    /* Buttons */
+    --resume-btn: #a79571;
+    --resume-btn-border: #ffffff;
+
+    /* Footer */
+    --footer-bg: #232125;
+    --footer-text: #f1f1f1;
+    --footer-border: #2a2a2e;
+    --footer-accent: rgb(255, 255, 255);
+    --footer-hover: #ffd900;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ================= BODY ================= */
+body {
+    background-color: var(--body-bg);
+}
+
+/* ================= NAVBAR ================= */
+.navbar-island {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: clamp(8px, 3vw, 28px);
+    font-family: "Stack Sans Text", sans-serif;
+    background: var(--navbar-bg);
+    backdrop-filter: blur(10px);
+    padding: 5px 20px;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.navbar-island:hover {
+    box-shadow:
+        0 4px 20px var(--navbar-hover-1),
+        0 0 40px var(--navbar-hover-2);
+}
+
+.navbar-island a {
+    text-decoration: none;
+    color: var(--navbar-text);
+    background: none;
+}
+
+main {
+    margin-top: var(--nav-gap);
+}
+
+/* ================= ABOUT SECTION ================= */
+.about-pic {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-about {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--about-bg);
+    width: 80%;
+    border-radius: clamp(0.8rem, 2vw, 1.6rem);
+    padding: 20px;
+}
+
+.top-row {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.left-name {
+    font-size: 5.25rem;
+    color: var(--name-text);
+    font-family: "Stack Sans Text", sans-serif;
+}
+
+.right-img {
+    width: clamp(7rem, 22vw, 20rem);
+    height: auto;
+}
+
+.right-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 12%;
+    object-fit: cover;
+}
+
+.bottom-about {
+    font-size: 1em;
+    color: var(--about-text);
+    font-family: "Stack Sans Text", sans-serif;
+}
+
+.download-button button{
+    padding: 1rem;
+    border-radius: 15px;
+    background-color: var(--resume-btn);
+    border: var(--resume-btn-border);
+    font-family: "Stack Sans Text", sans-serif;
+    color: rgb(31, 24, 24);
+}
+
+/* ================= SKILLS ================= */
+.skills {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem 0;
+}
+
+.left-skills {
+    text-align: center;
+    justify-content: center;
+    font-size: 2.8rem;
+    color: var(--skills-title);
+    font-family: "Stack Sans Text", sans-serif;
+    margin-bottom: 2rem;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.5em;
+    max-width: 1100px;
+}
+
+.skill1 {
+    padding: 0.7rem 1.2rem;
+    background-color: var(--skill-bg);
+    font-family: "Stack Sans Text", sans-serif;
+    border-radius: 0.6rem;
+    text-align: center;
+    white-space: nowrap;
+    transition: 0.25s ease;
+    cursor: pointer;
+    width: auto;
+    color: white;
+}
+
+.skill1:hover {
+    transform: scale(1.2);
+    box-shadow:
+        0 0 10px var(--skill-hover-1),
+        0 0 25px var(--skill-hover-2),
+        0 0 40px var(--skill-hover-3);
+}
+
+/* ================= PROJECTS ================= */
+.project-detail {
+    padding: 3rem;
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: auto;
+}
+
+.project-head {
+    font-size: 2.8rem;
+    color: var(--project-title);
+    font-family: "Stack Sans Text", sans-serif;
+    margin-bottom: 2rem;
+    text-align: center;
+    left: 50%;
+}
+
+.project-container {
+    background: var(--project-bg);
+    border-radius: 1rem;
+    padding: 1.4rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 0 18px var(--project-shadow);
+    transition: 0.3s ease;
+}
+
+.project-container:hover {
+    transform: scale(1.02);
+    box-shadow:
+        0 0 10px var(--project-hover-1),
+        0 0 25px var(--project-hover-2),
+        0 0 50px var(--project-hover-3);
+}
+
+.project-name {
+    font-size: 1.5rem;
+    font-family: "Stack Sans Text", sans-serif;
+    color: var(--project-name);
+    margin-bottom: 0.5rem;
+}
+
+.project-details {
+    color: var(--project-details);
+    line-height: 1.45;
+    font-size: 1rem;
+    font-family: "Stack Sans Text", sans-serif;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+    border-top: 1px solid var(--footer-border);
+    font-family: "Stack Sans Text", sans-serif;
+
+    /* responsive padding: top/bottom and left/right adapt to viewport */
+    padding-block: clamp(1rem, 3.2vw, 2.25rem);     /* top + bottom */
+    padding-inline: clamp(1rem, 6vw, 6rem);         /* left + right */
+}
+
+/* The container that holds the 4 columns + copyright */
+.footer {
+    display: flex;
+    flex-wrap: wrap;                    /* allow columns to wrap on small screens */
+    align-items: flex-start;
+    gap: clamp(0.75rem, 2vw, 2rem);     /* gap between columns */
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Column headings */
+.footer-first h3 {
+    color: var(--footer-accent);
+    margin: 0 0 clamp(0.5rem, 1.2vw, 0.8rem) 0;
+    font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+}
+
+/* Make lists more compact and responsive */
+.footerRef {
+    padding: 0;
+    margin: 0;
+}
+
+.footerRef li {
+    list-style: none;
+    margin-bottom: clamp(0.35rem, 0.8vw, 0.6rem);
+    font-size: clamp(0.9rem, 1.2vw, 1rem);
+}
+
+.footerRef li a {
+    text-decoration: none;
+    color: var(--footer-text);
+}
+
+/* Hover colour stays the same */
+.footerRef li a:hover {
+    color: var(--footer-hover);
+}
+
+/* Copyright block — forced full width and always visually below columns */
+.text-centerd {
+    width: 100%;                /* full width so it sits below the columns */
+    text-align: center;
+    color: var(--footer-text);
+    margin-top: clamp(0.75rem, 2vw, 1.5rem);
+    padding-block: clamp(0.25rem, 0.8vw, 0.6rem);
+    border-top: 1px solid rgba(255,255,255,0.03); /* subtle divider above copyright */
+    box-sizing: border-box;
+    font-size: clamp(0.8rem, 1.0vw, 0.95rem);
+}
+
+/* Make each footer column share space evenly on larger screens */
+.footer > div {
+    min-width: 11rem;           /* prevents columns collapsing too small */
+    flex: 1 1 clamp(12rem, 22%, 22%);  /* grow/shrink with a preferred basis */
+}
+
+/* Small-screen tweaks: stack columns vertically */
+@media (max-width: 880px) {
+    .footer {
+        justify-content: center;
+        gap: clamp(0.6rem, 3vw, 1.2rem);
+    }
+
+    .footer > div {
+        flex: 1 1 100%;
+        min-width: 0;
+        text-align: center;
+    }
+
+    .footerRef li {
+        display: inline-block;
+        margin: 0 0.6rem 0.6rem 0.6rem;
+    }
+}
+
+/* Extra-small screens: tighten spacing */
+@media (max-width: 420px) {
+    footer {
+        padding-inline: clamp(0.6rem, 4vw, 1rem);
+    }
+
+    .footerRef li {
+        margin: 0 0.45rem 0.45rem 0.45rem;
+        font-size: 0.88rem;
+    }
+}
+
+/* ================= BUTTONS (unchanged but responsive-safe) ================= */
+.leftSection .button {
+    background-color: var(--footer-accent);
+    padding: 0.75rem 1rem;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    font-size: clamp(0.9rem, 1.1vw, 1rem);
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.leftSection .button:hover {
+    background-color: var(--resume-btn);
+}
