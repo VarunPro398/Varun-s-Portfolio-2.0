@@ -37,7 +37,7 @@
     --project-hover-3: rgba(255, 0, 255, 0.8);
 
     /* Buttons */
-    --resume-btn: #a79571;
+    --resume-btn: #f3ac1d;
     --resume-btn-border: #ffffff;
 
     /* Footer */
@@ -145,7 +145,14 @@ main {
     background-color: var(--resume-btn);
     border: var(--resume-btn-border);
     font-family: "Stack Sans Text", sans-serif;
-    color: rgb(31, 24, 24);
+    color: rgb(255, 254, 254);
+}
+
+.download-button button:hover {
+    transition: 0.5s ease;
+    background-color: var(--resume-btn-border);
+    color: var(--resume-btn);
+    cursor: pointer;
 }
 
 /* ================= SKILLS ================= */
@@ -362,4 +369,173 @@ footer {
 
 .leftSection .button:hover {
     background-color: var(--resume-btn);
+}
+
+
+/* ----------------- MOBILE / TABLET OPTIMIZATIONS ----------------- */
+/* Append this block to the end of your existing style.css */
+
+/* Make navbar fit smaller screens */
+@media (max-width: 900px) {
+  :root { --nav-gap: 80px; }
+
+  .navbar-island {
+    gap: clamp(6px, 3.6vw, 18px);
+    padding: 6px 14px;
+    font-size: 0.95rem;
+  }
+}
+
+/* Tablet / small laptop adjustments */
+@media (max-width: 900px) {
+  .container-about {
+    width: 90%;                 /* give more space on small screens */
+    padding: 18px;
+    border-radius: 1rem;
+  }
+
+  .top-row {
+    gap: 1rem;
+    align-items: center;
+  }
+
+  /* reduce the huge name size so it doesn't overflow */
+  .left-name {
+    font-size: clamp(2.6rem, 6vw, 4rem);
+    line-height: 1.0;
+    text-align: left;
+    padding-left: 6px;
+  }
+
+  .right-img {
+    width: clamp(6.5rem, 28vw, 16rem);
+    flex-shrink: 0;
+  }
+
+  .bottom-about {
+    font-size: 0.98rem;
+    line-height: 1.55;
+  }
+
+  .download-button button {
+    padding: 0.9rem 1rem;
+    border-radius: 12px;
+  }
+}
+
+/* MOBILE (phones) layout: stack name and image and center content */
+@media (max-width: 480px) {
+  :root { --nav-gap: 68px; }
+
+  /* Container takes nearly full width on phones */
+  .container-about {
+    width: 96%;
+    padding: 16px;
+    border-radius: 1rem;
+  }
+
+  /* Switch to vertical layout: photo above name (more natural on mobile) */
+  .top-row {
+    display: flex;
+    flex-direction: column;      /* stack vertically */
+    align-items: center;
+    gap: 18px;
+  }
+
+  /* Make name centered and readable */
+  .left-name {
+    font-size: clamp(2.2rem, 10vw, 3rem);
+    text-align: center;
+    letter-spacing: 0.6px;
+    margin: 0;
+    line-height: 1.02;
+    padding: 0;
+  }
+
+  /* Photo becomes wider, circular-ish on small screens */
+  .right-img {
+    width: 48vw;                /* ~half the viewport width */
+    max-width: 220px;
+    border-radius: 18%;
+  }
+
+  .right-img img {
+    border-radius: 18%;
+  }
+
+  /* longer paragraphs, bigger line-height for readability */
+  .bottom-about {
+    font-size: 0.98rem;
+    line-height: 1.6;
+    text-align: left;           /* still keep left aligned for paragraphs */
+    padding-inline: 4px;
+  }
+
+  /* Make the download/resume button stretch full width (visual anchor) */
+  .download-button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 12px;
+  }
+
+  .download-button a,
+  .download-button button {
+    width: 100%;
+    max-width: 360px;
+    display: inline-block;
+    box-sizing: border-box;
+  }
+
+  .download-button button {
+    padding: 0.85rem;
+    border-radius: 12px;
+    font-size: 1rem;
+  }
+
+  /* Reduce big project card padding on mobile */
+  .project-detail {
+    padding: 1.5rem;
+    width: 96%;
+  }
+
+  .project-container {
+    padding: 1rem;
+  }
+
+  .project-name {
+    font-size: 1.05rem;
+  }
+
+  .project-details {
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+
+  /* Footer adjustments for phones */
+  footer {
+    padding-inline: clamp(0.6rem, 4vw, 1rem);
+    padding-block: 1rem;
+  }
+
+  .navbar-island {
+    top: 12px;      /* avoid overlapping with mobile status bar */
+    padding: 6px 12px;
+    gap: 10px;
+    font-size: 0.95rem;
+  }
+}
+
+/* Tiny polish: prevent huge left-name from overflowing on narrow but tall viewports */
+.left-name {
+  word-break: break-word;
+  hyphens: auto;
+}
+
+/* Optional: reduce heavy shadows for low-power devices (prefers-reduced-motion) */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
 }
