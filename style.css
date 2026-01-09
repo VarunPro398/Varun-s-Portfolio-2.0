@@ -373,9 +373,7 @@ footer {
 
 
 /* ----------------- MOBILE / TABLET OPTIMIZATIONS ----------------- */
-/* Append this block to the end of your existing style.css */
 
-/* Make navbar fit smaller screens */
 @media (max-width: 900px) {
   :root { --nav-gap: 80px; }
 
@@ -427,7 +425,7 @@ footer {
 @media (max-width: 480px) {
   :root { --nav-gap: 68px; }
 
-  /* Container takes nearly full width on phones */
+
   .container-about {
     width: 96%;
     padding: 16px;
@@ -467,7 +465,7 @@ footer {
   .bottom-about {
     font-size: 0.98rem;
     line-height: 1.6;
-    text-align: left;           /* still keep left aligned for paragraphs */
+    text-align: left;           
     padding-inline: 4px;
   }
 
